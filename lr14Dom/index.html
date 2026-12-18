@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №14 — DOM та події</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Лабораторна робота №14</h1>
+
+    <!-- Завдання 2. Динамічна зміна тексту -->
+    <section class="card">
+      <h2>Завдання 2. Динамічна зміна тексту</h2>
+      <h3 id="dynamicHeading">Початковий заголовок</h3>
+      <button id="changeTextBtn" type="button">Змінити текст</button>
+    </section>
+
+    <!-- Завдання 3. Робота з полем введення та валідація -->
+    <section class="card">
+      <h2>Завдання 3. Привітання та валідація</h2>
+      <div class="input-group">
+        <input id="nameInput" type="text" placeholder="Введіть ваше ім'я">
+        <button id="greetBtn" type="button">Привітатися</button>
+        <button id="clearBtn" type="button" class="secondary">Очистити</button>
+      </div>
+      <p id="greetingMessage" class="message"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
